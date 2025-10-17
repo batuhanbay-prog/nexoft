@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="blue_100">#FFE3F2FF</color>
+    <color name="blue_500">#FF007AFF</color>
+    <color name="blue_900">#FF003A7A</color>
+    <color name="green_100">#FFE8F8EA</color>
+    <color name="green_500">#FF34C759</color>
+    <color name="green_900">#FF1A5E2C</color>
+    <color name="grey_100">#FFE5E5EA</color>
+    <color name="grey_200">#FFD1D1D6</color>
+    <color name="grey_50">#FFF2F2F7</color>
+    <color name="grey_500">#FF8E8E93</color>
+    <color name="grey_900">#FF1C1C1E</color>
+    <color name="red_500">#FFFF3B30</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_photo">Add Photo</string>
+    <string name="all_done">All Done!</string>
+    <string name="app_name">Contacts</string>
+    <string name="camera">Camera</string>
+    <string name="cancel">Cancel</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="clear_all">Clear All</string>
+    <string name="contact_already_saved">This contact is already saved your phone.</string>
+    <string name="contacts_added_here">Contacts you\'ve added will appear here.</string>
+    <string name="create_new_contact">Create New Contact</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirmation">Are you sure you want to delete this contact?</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="done">Done</string>
+    <string name="edit">Edit</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="first_name">First Name</string>
+    <string name="gallery">Gallery</string>
+    <string name="last_name">Last Name</string>
+    <string name="new_contact">New Contact</string>
+    <string name="new_contact_saved">New contact saved \ud83c\udf89</string>
+    <string name="no">No</string>
+    <string name="no_contacts">No Contacts</string>
+    <string name="no_results">No Results</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="save_to_my_phone_contact">Save to My Phone Contact</string>
+    <string name="search_by_name">Search by name</string>
+    <string name="search_history">SEARCH HISTORY</string>
+    <string name="user_is_deleted">User is deleted!</string>
+    <string name="user_is_updated">User is updated!</string>
+    <string name="user_not_found">The user you are looking for could not be found.</string>
+    <string name="yes">Yes</string>
+    <string name="your_results_matches">YOUR RESULTS MATCHES</string>
+    <style name="Theme.PhoneDirectory" parent="Theme.AppCompat.DayNight">
+        
+        <item name="colorPrimary">@color/blue_500</item>
+        <item name="colorPrimaryDark">@color/blue_900</item>
+        <item name="colorAccent">@color/green_500</item>
+        
+        
+        <item name="android:colorBackground">@color/grey_50</item>
+        <item name="android:textColorPrimary">@color/grey_900</item>
+        
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/blue_500</item>
+    </style>
+</resources>

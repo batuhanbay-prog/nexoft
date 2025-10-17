@@ -1,0 +1,475 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:2:1-36:12
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:2:1-36:12
+MERGED from [com.airbnb.android:lottie-compose:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\43eef5cb453f29d5412ac2dddcddde5d\transformed\lottie-compose-6.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f4c51fe6fd7488d5ccb5f89c7695d070\transformed\coil-compose-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-permissions:0.32.0] C:\Users\KORTECH\.gradle\caches\transforms-3\96cbbbf4e242596176e5a929d12970be\transformed\accompanist-permissions-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d75fd433f76bc2b385e8eb5fb1dea18e\transformed\coil-compose-base-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a773ef63586df793e7d87eb31ba1e5b9\transformed\coil-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\50a01078adca78e007d48accc6653ca6\transformed\coil-base-2.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\54fe008dcdcc2be4e7b53f7cfd0d7f98\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\KORTECH\.gradle\caches\transforms-3\7ef5cd8966244851424304524db9a64d\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [com.airbnb.android:lottie:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\88dfd7fbd47bfce6d88918e85ec12b65\transformed\lottie-6.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\0ec0bf9ab51d49f3257ad7ed59d68f32\transformed\hilt-navigation-compose-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\760b44984fc5ffe02bbe18246690f97e\transformed\hilt-navigation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\4d34b5d1f66d71f5022ed1a91ee083a4\transformed\navigation-common-2.7.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\c77e25fff580c9551add4cf05c13753d\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\c0889f1ef2bba601c275abe4aec52704\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\31bc94c6bd966f14874c0882f9c574a1\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\561e08cd3de5cc99bc4dd6230b9fdfa7\transformed\navigation-compose-2.7.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.dagger:hilt-android:2.48] C:\Users\KORTECH\.gradle\caches\transforms-3\32c88b7d70021358f30690974d99beec\transformed\hilt-android-2.48\AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\10d88740160af470781d3bc3a80998b8\transformed\material3-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\eca241b163f039de797c12d52686ebb7\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\94cff296e22182106bc7a59b5d497ea8\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.5.1] C:\Users\KORTECH\.gradle\caches\transforms-3\c2dd451a1596056385cc98c4a61c133e\transformed\fragment-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\4b810892595989bf1092e7f118c00444\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\d11ff58242ecb827cbfaaf723e7466e0\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\ed61bd77c944439e83b7076b0e07d709\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\449d59c946169f64b17992bf257329d5\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\f42e68428ad0814dfdee8a1209e1fa6a\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\f6cff1c9b77b1450adca37b16ca5cf4a\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\fa5a9ea435252c26459c02b086e66bad\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\96072b76e381758d528f1c8bb34e5207\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\c472bd6512d86939387c5e3ad20989df\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\b931f151c1a2cd12bccd8d42bb586269\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\675c7e13d1be9f603079458b7825f4f0\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\74851b990973b9665a62491ce3bf081f\transformed\material-1.4.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\18666105866cb566fec73c602ff0817b\transformed\material-ripple-1.4.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-extended:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\c75b59852119957018cb4be6479cb1f6\transformed\material-icons-extended-1.4.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-core:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\b7954fc636d10eaef6925e4bf0f7bea3\transformed\material-icons-core-1.4.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\1ccca5f522c3be127323535e9085cbfc\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\1c0c0616f104e6314b7fb430d1a27175\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\353fe32bde1f12989c7aada4aaff58b1\transformed\activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\aa2b2bc309fcc39b677f4f8056d9eb13\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\15fc91cdd935d6bc1f7be81e917a6852\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\6e95347096e5ca0352a0c44d0c683a25\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\aa67e06ff716a85f4d11d5b15e0b4293\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\b55a1a6e065ce0bd31b1f5079509962f\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\006dab917580706c6b056c47f4fb2434\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\04d0b75e9b00276a06c7c1b0d0f141e6\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\791c6b5690f8563230c020215a4d1f83\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\496b6d387d8116fc6e1e6b952a49375e\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\51b9216aa39c32b4c5f5209fb0f5ac5f\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a004d349e1ef6ff480d26f98cfb9de25\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\92fafe43f203a36506a84fd597004b79\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\7e22278faeb3fcfbbba8b150d7702cf4\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\014b710a16c77d8f3b162ecd3b120229\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\37222aeeba7f7a22356b62408d06b510\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\65deabe257f7e997e6ce8ff78209caf1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\1d1ae8849cc2ba23ceb8be5d2fe5a185\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\bf846718f6fb2e85f321c7697e046ee3\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\KORTECH\.gradle\caches\transforms-3\ca49067143bae809b9a4eaf30e5b7674\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\KORTECH\.gradle\caches\transforms-3\dd4947d311e27d6d6ee4e58388ff4203\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\c6b9a90e9a2104d6e89cd93986698e26\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a093f8e8e94f42550429af5f9c26a020\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\914df83f482852b9300396a617475a2a\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\e6216d427bf73cb4d0d7462989954e11\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\b25658ec0800f5d6accf964ec4e876fc\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\df0f5c883f59477bc7a6bbb452ebb0f5\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\KORTECH\.gradle\caches\transforms-3\ac4e91124fe118b56e296f5e12f95a6f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.github.aakira:napier-android-debug:1.4.1] C:\Users\KORTECH\.gradle\caches\transforms-3\8f3a0133c39879bcf784d59cc662461a\transformed\napier-debug\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\KORTECH\.gradle\caches\transforms-3\3229ee92af0345c58ac918a6020eb36d\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\81506be290b042070f8f671fb95178d8\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\b64ce964d3fdd8d6aedbb9cefd95e60e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\0df16cff00d898330005619b2fa3e447\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\c2e7a330c2999313c4bbcbdb2f511b07\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\KORTECH\.gradle\caches\transforms-3\25893be6297b9d2b4e52f8ea1252ae36\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] C:\Users\KORTECH\.gradle\caches\transforms-3\6ada8721cfd795efbc370e92b50e231c\transformed\dagger-lint-aar-2.48\AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:7:5-80
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:7:22-77
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:8:5-65
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:8:22-62
+uses-permission#android.permission.WRITE_CONTACTS
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:9:5-73
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:9:22-70
+uses-permission#android.permission.READ_CONTACTS
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:10:5-72
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:10:22-69
+application
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:12:5-34:19
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:12:5-34:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [com.airbnb.android:lottie:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\88dfd7fbd47bfce6d88918e85ec12b65\transformed\lottie-6.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\88dfd7fbd47bfce6d88918e85ec12b65\transformed\lottie-6.1.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\b64ce964d3fdd8d6aedbb9cefd95e60e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\b64ce964d3fdd8d6aedbb9cefd95e60e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:20:9-35
+	android:label
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:18:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:16:9-54
+	android:roundIcon
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:19:9-48
+	tools:targetApi
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:23:9-29
+	android:icon
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:17:9-43
+	android:allowBackup
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:14:9-35
+	android:theme
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:21:9-52
+	android:dataExtractionRules
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:15:9-65
+	android:usesCleartextTraffic
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:22:9-44
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:13:9-50
+activity#com.batuhan.phonedirectory.MainActivity
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:24:9-33:20
+	android:label
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:27:13-45
+	android:exported
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:26:13-36
+	android:theme
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:28:13-56
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:25:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:29:13-32:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:30:17-69
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:30:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:31:17-77
+	android:name
+		ADDED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml:31:27-74
+uses-sdk
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+MERGED from [com.airbnb.android:lottie-compose:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\43eef5cb453f29d5412ac2dddcddde5d\transformed\lottie-compose-6.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie-compose:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\43eef5cb453f29d5412ac2dddcddde5d\transformed\lottie-compose-6.1.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f4c51fe6fd7488d5ccb5f89c7695d070\transformed\coil-compose-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f4c51fe6fd7488d5ccb5f89c7695d070\transformed\coil-compose-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-permissions:0.32.0] C:\Users\KORTECH\.gradle\caches\transforms-3\96cbbbf4e242596176e5a929d12970be\transformed\accompanist-permissions-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-permissions:0.32.0] C:\Users\KORTECH\.gradle\caches\transforms-3\96cbbbf4e242596176e5a929d12970be\transformed\accompanist-permissions-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d75fd433f76bc2b385e8eb5fb1dea18e\transformed\coil-compose-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d75fd433f76bc2b385e8eb5fb1dea18e\transformed\coil-compose-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a773ef63586df793e7d87eb31ba1e5b9\transformed\coil-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a773ef63586df793e7d87eb31ba1e5b9\transformed\coil-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\50a01078adca78e007d48accc6653ca6\transformed\coil-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] C:\Users\KORTECH\.gradle\caches\transforms-3\50a01078adca78e007d48accc6653ca6\transformed\coil-base-2.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\54fe008dcdcc2be4e7b53f7cfd0d7f98\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\54fe008dcdcc2be4e7b53f7cfd0d7f98\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\KORTECH\.gradle\caches\transforms-3\7ef5cd8966244851424304524db9a64d\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\KORTECH\.gradle\caches\transforms-3\7ef5cd8966244851424304524db9a64d\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.airbnb.android:lottie:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\88dfd7fbd47bfce6d88918e85ec12b65\transformed\lottie-6.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\88dfd7fbd47bfce6d88918e85ec12b65\transformed\lottie-6.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\0ec0bf9ab51d49f3257ad7ed59d68f32\transformed\hilt-navigation-compose-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\0ec0bf9ab51d49f3257ad7ed59d68f32\transformed\hilt-navigation-compose-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\760b44984fc5ffe02bbe18246690f97e\transformed\hilt-navigation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\760b44984fc5ffe02bbe18246690f97e\transformed\hilt-navigation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\4d34b5d1f66d71f5022ed1a91ee083a4\transformed\navigation-common-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\4d34b5d1f66d71f5022ed1a91ee083a4\transformed\navigation-common-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\c77e25fff580c9551add4cf05c13753d\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\c77e25fff580c9551add4cf05c13753d\transformed\navigation-runtime-2.7.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\c0889f1ef2bba601c275abe4aec52704\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\c0889f1ef2bba601c275abe4aec52704\transformed\navigation-common-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\31bc94c6bd966f14874c0882f9c574a1\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\31bc94c6bd966f14874c0882f9c574a1\transformed\navigation-runtime-ktx-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\561e08cd3de5cc99bc4dd6230b9fdfa7\transformed\navigation-compose-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.5] C:\Users\KORTECH\.gradle\caches\transforms-3\561e08cd3de5cc99bc4dd6230b9fdfa7\transformed\navigation-compose-2.7.5\AndroidManifest.xml:5:5-44
+MERGED from [com.google.dagger:hilt-android:2.48] C:\Users\KORTECH\.gradle\caches\transforms-3\32c88b7d70021358f30690974d99beec\transformed\hilt-android-2.48\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.48] C:\Users\KORTECH\.gradle\caches\transforms-3\32c88b7d70021358f30690974d99beec\transformed\hilt-android-2.48\AndroidManifest.xml:18:3-42
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\10d88740160af470781d3bc3a80998b8\transformed\material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\10d88740160af470781d3bc3a80998b8\transformed\material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\eca241b163f039de797c12d52686ebb7\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\eca241b163f039de797c12d52686ebb7\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\94cff296e22182106bc7a59b5d497ea8\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\94cff296e22182106bc7a59b5d497ea8\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.5.1] C:\Users\KORTECH\.gradle\caches\transforms-3\c2dd451a1596056385cc98c4a61c133e\transformed\fragment-1.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] C:\Users\KORTECH\.gradle\caches\transforms-3\c2dd451a1596056385cc98c4a61c133e\transformed\fragment-1.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\4b810892595989bf1092e7f118c00444\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\4b810892595989bf1092e7f118c00444\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\d11ff58242ecb827cbfaaf723e7466e0\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\d11ff58242ecb827cbfaaf723e7466e0\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\ed61bd77c944439e83b7076b0e07d709\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\ed61bd77c944439e83b7076b0e07d709\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\449d59c946169f64b17992bf257329d5\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\449d59c946169f64b17992bf257329d5\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\f42e68428ad0814dfdee8a1209e1fa6a\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\f42e68428ad0814dfdee8a1209e1fa6a\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\f6cff1c9b77b1450adca37b16ca5cf4a\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\f6cff1c9b77b1450adca37b16ca5cf4a\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\fa5a9ea435252c26459c02b086e66bad\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\fa5a9ea435252c26459c02b086e66bad\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\96072b76e381758d528f1c8bb34e5207\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\96072b76e381758d528f1c8bb34e5207\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\c472bd6512d86939387c5e3ad20989df\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\c472bd6512d86939387c5e3ad20989df\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\b931f151c1a2cd12bccd8d42bb586269\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\b931f151c1a2cd12bccd8d42bb586269\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\675c7e13d1be9f603079458b7825f4f0\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\675c7e13d1be9f603079458b7825f4f0\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\74851b990973b9665a62491ce3bf081f\transformed\material-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\74851b990973b9665a62491ce3bf081f\transformed\material-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\18666105866cb566fec73c602ff0817b\transformed\material-ripple-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\18666105866cb566fec73c602ff0817b\transformed\material-ripple-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-extended:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\c75b59852119957018cb4be6479cb1f6\transformed\material-icons-extended-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-extended:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\c75b59852119957018cb4be6479cb1f6\transformed\material-icons-extended-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\b7954fc636d10eaef6925e4bf0f7bea3\transformed\material-icons-core-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core:1.4.3] C:\Users\KORTECH\.gradle\caches\transforms-3\b7954fc636d10eaef6925e4bf0f7bea3\transformed\material-icons-core-1.4.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\1ccca5f522c3be127323535e9085cbfc\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\1ccca5f522c3be127323535e9085cbfc\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\1c0c0616f104e6314b7fb430d1a27175\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\1c0c0616f104e6314b7fb430d1a27175\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\353fe32bde1f12989c7aada4aaff58b1\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\353fe32bde1f12989c7aada4aaff58b1\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\aa2b2bc309fcc39b677f4f8056d9eb13\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\KORTECH\.gradle\caches\transforms-3\aa2b2bc309fcc39b677f4f8056d9eb13\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\15fc91cdd935d6bc1f7be81e917a6852\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\15fc91cdd935d6bc1f7be81e917a6852\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\6e95347096e5ca0352a0c44d0c683a25\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\6e95347096e5ca0352a0c44d0c683a25\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\aa67e06ff716a85f4d11d5b15e0b4293\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\aa67e06ff716a85f4d11d5b15e0b4293\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\b55a1a6e065ce0bd31b1f5079509962f\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\b55a1a6e065ce0bd31b1f5079509962f\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\006dab917580706c6b056c47f4fb2434\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\006dab917580706c6b056c47f4fb2434\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\04d0b75e9b00276a06c7c1b0d0f141e6\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\04d0b75e9b00276a06c7c1b0d0f141e6\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\791c6b5690f8563230c020215a4d1f83\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\791c6b5690f8563230c020215a4d1f83\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\496b6d387d8116fc6e1e6b952a49375e\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\496b6d387d8116fc6e1e6b952a49375e\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\51b9216aa39c32b4c5f5209fb0f5ac5f\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\51b9216aa39c32b4c5f5209fb0f5ac5f\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a004d349e1ef6ff480d26f98cfb9de25\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a004d349e1ef6ff480d26f98cfb9de25\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\92fafe43f203a36506a84fd597004b79\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\92fafe43f203a36506a84fd597004b79\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\7e22278faeb3fcfbbba8b150d7702cf4\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\7e22278faeb3fcfbbba8b150d7702cf4\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\014b710a16c77d8f3b162ecd3b120229\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\014b710a16c77d8f3b162ecd3b120229\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\37222aeeba7f7a22356b62408d06b510\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\37222aeeba7f7a22356b62408d06b510\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\65deabe257f7e997e6ce8ff78209caf1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\KORTECH\.gradle\caches\transforms-3\65deabe257f7e997e6ce8ff78209caf1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\1d1ae8849cc2ba23ceb8be5d2fe5a185\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\1d1ae8849cc2ba23ceb8be5d2fe5a185\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\bf846718f6fb2e85f321c7697e046ee3\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\bf846718f6fb2e85f321c7697e046ee3\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\KORTECH\.gradle\caches\transforms-3\ca49067143bae809b9a4eaf30e5b7674\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\KORTECH\.gradle\caches\transforms-3\ca49067143bae809b9a4eaf30e5b7674\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\KORTECH\.gradle\caches\transforms-3\dd4947d311e27d6d6ee4e58388ff4203\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\KORTECH\.gradle\caches\transforms-3\dd4947d311e27d6d6ee4e58388ff4203\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\c6b9a90e9a2104d6e89cd93986698e26\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\c6b9a90e9a2104d6e89cd93986698e26\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a093f8e8e94f42550429af5f9c26a020\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\a093f8e8e94f42550429af5f9c26a020\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\914df83f482852b9300396a617475a2a\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\914df83f482852b9300396a617475a2a\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\e6216d427bf73cb4d0d7462989954e11\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\e6216d427bf73cb4d0d7462989954e11\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\b25658ec0800f5d6accf964ec4e876fc\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\b25658ec0800f5d6accf964ec4e876fc\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\df0f5c883f59477bc7a6bbb452ebb0f5\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\df0f5c883f59477bc7a6bbb452ebb0f5\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\KORTECH\.gradle\caches\transforms-3\ac4e91124fe118b56e296f5e12f95a6f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\KORTECH\.gradle\caches\transforms-3\ac4e91124fe118b56e296f5e12f95a6f\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [io.github.aakira:napier-android-debug:1.4.1] C:\Users\KORTECH\.gradle\caches\transforms-3\8f3a0133c39879bcf784d59cc662461a\transformed\napier-debug\AndroidManifest.xml:7:5-9:41
+MERGED from [io.github.aakira:napier-android-debug:1.4.1] C:\Users\KORTECH\.gradle\caches\transforms-3\8f3a0133c39879bcf784d59cc662461a\transformed\napier-debug\AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\KORTECH\.gradle\caches\transforms-3\3229ee92af0345c58ac918a6020eb36d\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\KORTECH\.gradle\caches\transforms-3\3229ee92af0345c58ac918a6020eb36d\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\81506be290b042070f8f671fb95178d8\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\81506be290b042070f8f671fb95178d8\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\b64ce964d3fdd8d6aedbb9cefd95e60e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\b64ce964d3fdd8d6aedbb9cefd95e60e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\0df16cff00d898330005619b2fa3e447\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\0df16cff00d898330005619b2fa3e447\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\c2e7a330c2999313c4bbcbdb2f511b07\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\KORTECH\.gradle\caches\transforms-3\c2e7a330c2999313c4bbcbdb2f511b07\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\KORTECH\.gradle\caches\transforms-3\25893be6297b9d2b4e52f8ea1252ae36\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\KORTECH\.gradle\caches\transforms-3\25893be6297b9d2b4e52f8ea1252ae36\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] C:\Users\KORTECH\.gradle\caches\transforms-3\6ada8721cfd795efbc370e92b50e231c\transformed\dagger-lint-aar-2.48\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] C:\Users\KORTECH\.gradle\caches\transforms-3\6ada8721cfd795efbc370e92b50e231c\transformed\dagger-lint-aar-2.48\AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\KORTECH\Desktop\nexoft\PhoneDirectory\app\src\main\AndroidManifest.xml
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\KORTECH\.gradle\caches\transforms-3\f627b46a663e98eb8c1c201a6434c658\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\3dee5cc732325ddc97f843233b03878f\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\KORTECH\.gradle\caches\transforms-3\820b80c422c1dbd1e3f1651bfa228c07\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\KORTECH\.gradle\caches\transforms-3\a06fb1bd61d239b755008490456e718c\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\KORTECH\.gradle\caches\transforms-3\866ef731a0db5dc52fce92316ad68fc2\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\KORTECH\.gradle\caches\transforms-3\f6de007f4d7ab84dcb153f77ace41004\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.batuhan.phonedirectory.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.batuhan.phonedirectory.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\KORTECH\.gradle\caches\transforms-3\d64fc913c4737c4da27574875db21ead\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\KORTECH\.gradle\caches\transforms-3\4b9e929bf35a99cb1eb2a3da557606b8\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
